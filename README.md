@@ -34,13 +34,12 @@
 
 ## 版本发布说明
 
-**最新更新 · 0.3.113 · 2026-12-23（北京时间）**
+**最新更新 · 0.3.114 · 2026-12-25（北京时间）**
 
-- 补全「关于 → 本作者的其他 Duo 模块」，可查看小红书、酷安、微博、虎扑和小黑盒的介绍并打开各自公开仓库。
-- 当前产品单独标记，避免重复条目。
-- 补齐 LSPosed 模块仓库的公开简介，满足模块搜索收录要求。
+- 支持小黑盒 1.3.408（1168），保留对 1.3.407（1166）和 1.3.406（1164）的支持。
+- 真机复测内外屏导航、搜索及返回、图文大图、视频评论和全屏切换。
 
-[下载 0.3.113 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xiaoheiheduo/releases/tag/125-0.3.113)
+[下载 0.3.114 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xiaoheiheduo/releases/download/126-0.3.114/XiaoheiheDuo-0.3.114.apk) · [SHA-256 校验文件](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xiaoheiheduo/releases/download/126-0.3.114/SHA256SUMS)
 
 [查看完整版本更新记录](CHANGELOG.md)
 

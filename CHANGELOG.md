@@ -1,5 +1,14 @@
 # 小黑盒 Duo 更新记录
 
+## 0.3.114
+
+2026-12-25 · 公开正式发行
+
+- 支持小黑盒 1.3.408（1168），保留对 1.3.407（1166）和 1.3.406（1164）的支持。
+- 真机复测内外屏导航、搜索及返回、图文大图、视频评论和全屏切换。
+
+[下载正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xiaoheiheduo/releases/download/126-0.3.114/XiaoheiheDuo-0.3.114.apk) · [SHA-256 校验文件](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xiaoheiheduo/releases/download/126-0.3.114/SHA256SUMS)
+
 ## 0.3.113
 
 2026-12-23 · 公开正式发行
