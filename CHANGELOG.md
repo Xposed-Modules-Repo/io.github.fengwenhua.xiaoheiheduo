@@ -1,5 +1,19 @@
 # 小黑盒 Duo 更新记录
 
+## 0.3.217
+
+2027-01-01 · 公开正式发行
+
+- 新增小黑盒 1.3.409（1170）适配，更新游戏库和图文评论入口。
+- 「我」页的右栏与列表底色对齐，收淡工具、数据与动态、主导航的投影。
+- 改善游戏详情、商城、搜索和发售日历的镜头避让，修复小程序广场窄窗与设置页底边。
+- 稳定图文侧栏、时间圆环及播放器切换，调整视频进度条和评论操作位置。
+- 外屏正竖和倒竖默认使用右侧导航。需要底栏时，可在「常规」关闭「外屏竖屏右侧栏」。
+- 按住导航项即可预览，松手再切页。改善慢拖和跨多个标签点按时的停顿。
+- 新增默认开启的「弱化背景对比」，并在关于页加入微信 Duo。
+
+[下载 0.3.217 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xiaoheiheduo/releases/download/229-0.3.217/XiaoheiheDuo-0.3.217.apk) · [SHA-256 校验文件](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xiaoheiheduo/releases/download/229-0.3.217/SHA256SUMS)
+
 ## 0.3.114
 
 2026-12-25 · 公开正式发行
